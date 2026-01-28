@@ -1,0 +1,108 @@
+body{
+    background-image: url(a.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 95vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(3px);
+}
+.glass-effect{
+    background-image: url(a.jpg);
+    background-position: center;
+    background-size: cover;
+
+    margin: 0;
+    padding: 0;
+    font-family: cursive;
+
+   width: 920px;
+   height: 520px;
+   background: radial-gradient(rgb(255,255,255,0.6));
+   border-radius: 20px;
+    box-shadow:  5px 10px 20px rgba(0,0,0,0.6);
+}
+.logo{
+    color: black;
+    font-size: 35px;
+    float:left;
+    cursor: pointer;
+}
+nav{
+    display: flex;
+    align-items: center;
+    padding: 10px 5%;
+}
+nav ul{
+   flex: 1;
+   text-align: right;
+}
+nav ul li{
+    list-style: none;
+    display: inline-block;
+    margin: 0 20px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: black;
+   
+}
+nav ul li a:hover{
+    color: white;
+}
+img{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.info{
+    margin-left: 30px;
+    padding: 18px;
+}
+p{
+    color: white;
+}
+button{
+    cursor: pointer;
+    text-decoration: none;
+    padding: 6px 16px;
+    font-size: 18px;
+    color:white;
+    background-color: black;
+    border: 0;
+    outline: 0;
+    font-family: cursive;
+    border-radius: 5px;
+    transition: 0.2s  ;
+}
+button:hover{
+    background-color: white;
+    color: black;
+
+}
+.icons{
+    width: 465px;
+    float: left;
+    height: 70px;
+    margin-top:-5%;
+    margin-left: 2%;
+}
+.icons a{
+    text-decoration: none;
+    color: #fcf9f9;
+}
+.icons ion-icon{
+    color: #fff;
+    font-size: 24px;
+    padding-left: 14px;
+    padding-top: 5px;
+    transition: 0.3s ease;
+}
+.icons ion-icon:hover{
+   color:#090905
+}
+
+
+
